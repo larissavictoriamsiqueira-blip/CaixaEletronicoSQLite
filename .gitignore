@@ -1,4 +1,9 @@
+# Visual Studio
+.vs/
 
-﻿.vs/
+# Compilação
 bin/
 obj/
+
+# Banco SQLite
+*.db
